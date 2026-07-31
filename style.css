@@ -47,6 +47,7 @@ button {
     padding: 8px;
     font-size: large;
     font-weight: bolder;
+    border-color: #3882F6;
 }
 
 
@@ -87,5 +88,55 @@ padding: 16px;
 
 p{
     margin-top: 10px;
+}
+
+.quote {
+    font-size: 40px;
+    background-color: #E5E7EB;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+    padding: 160px;
+}
+
+.author {
+    display: block;
+    text-align: right;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+.sign-up {
+    background-color: #3882F6;
+    border-radius: 16px;
+    color: #1F2937;
+    font-weight: 900;
+    padding: 80px;
+    max-height: 90px;
+    width: 600px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    margin: 20px;
+    color: white;
+
+    
+}
+
+.action-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.action-btn {
+    border: 2px solid white;
+    gap: 30px;
+    margin: 16px;
+}
+
+.footer {
+    background-color: #1F2937;
+    color: white;
 }
 
